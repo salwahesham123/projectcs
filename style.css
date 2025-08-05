@@ -1,0 +1,28 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hover-shadow:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease-in-out;
+}
+
+.btn-primary {
+  background-color: #0077cc;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #005fa3;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
